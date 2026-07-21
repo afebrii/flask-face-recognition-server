@@ -1,0 +1,27 @@
+# Virtual Environment
+.venv-windows/
+venv/
+ENV/
+.venv/
+
+# Python Cache
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# Flask/SQLAlchemy
+instance/
+.webassets-cache
+app.db
+
+# Environment Variables
+.env
+.env.*
+
+# Media Uploads & Datasets
+uploads/
+*.zip
+
+# OS files
+.DS_Store
+Thumbs.db
